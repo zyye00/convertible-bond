@@ -1,0 +1,7 @@
+# Local data and runtime state
+/data/**
+!/data/.gitkeep
+
+# Editor and system files
+.vscode/
+.DS_Store
