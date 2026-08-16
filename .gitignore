@@ -1,6 +1,6 @@
 # Local data and runtime state
 /data/**
-!/data/.gitkeep
+!/data/candidates.md
 
 # Editor and system files
 .vscode/
